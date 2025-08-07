@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hangman</title>
+    <link rel="stylesheet" href="./hangman.css" />
+  </head>
+  <body>
+    <div class="dialog" id="game-over">
+      <h1>Game Over</h1>
+      <p>Answer: <span id="answer"></span></p>
+      <button onclick="restart()">Restart</button>
+    </div>
+    <div class="dialog" id="game-win">
+      <h1>You Win!</h1>
+      <button onclick="restart()">Restart</button>
+    </div>
+
+    <img id="hangman-img" src="./0.jpg" alt="Hangman" />
+    <div id="fails">Fails: 0</div>
+    <div id="word"></div>
+    <div id="letters"></div>
+
+    <script src="./hangman.js"></script>
+  </body>
+</html>
